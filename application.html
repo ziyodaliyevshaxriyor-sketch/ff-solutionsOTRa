@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CDL A Driver Application</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="header-left">
+        <img src="logo.png" class="logo">
+    </div>
+    <div class="header-center">CDL A Driver Application</div>
+</header>
+
+<div class="form-container">
+    <form id="driverForm">
+
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Phone</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Experience (Years)</label>
+        <input type="number" id="exp" required>
+
+        <label>Weekly Miles (4000-5000)</label>
+        <input type="number" min="4000" max="5000" required>
+
+        <label>ELD (Readonly)</label>
+        <input type="text" value="Agreed" readonly>
+
+        <label>Home Time</label>
+        <select required>
+            <option>3 weeks on / 3 days off</option>
+            <option>4 weeks on / 4 days off</option>
+            <option>5 weeks on / 5 days off</option>
+            <option>6-8 weeks on / 1 week off</option>
+        </select>
+
+        <label>Trailer Type (Readonly)</label>
+        <input type="text" value="Dry Van / Reefer" readonly>
+
+        <label>Additional Trailer (Optional)</label>
+        <input type="text">
+
+        <label>Amazon Experience</label>
+        <select>
+            <option>No</option>
+            <option>Yes</option>
+        </select>
+
+        <label>Last Company</label>
+        <input type="text">
+
+        <label>Location (State)</label>
+        <input type="text">
+
+        <label>ZIP Code</label>
+        <input type="text" required>
+
+        <label>Ready Date</label>
+        <input type="date" required>
+
+        <label>Referred by</label>
+        <input type="text" value="Shane" readonly>
+
+        <label>CDL Front</label>
+        <input type="file" required>
+
+        <label>CDL Back</label>
+        <input type="file" required>
+
+        <label>Medical Card</label>
+        <input type="file" required>
+
+        <button type="submit" class="submit-btn">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
